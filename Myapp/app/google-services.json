@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "613411172911",
+    "project_id": "itrain-483f8",
+    "storage_bucket": "itrain-483f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613411172911:android:91129fc7357faaacf3ccda",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8vR6ZRcF90SMs1821ra-E34R1pV9Qz4U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

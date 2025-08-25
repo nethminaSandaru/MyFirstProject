@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Myapp">
+        <activity
+            android:name=".History"
+            android:exported="false" />
+        <activity
+            android:name=".Privacy"
+            android:exported="false" />
+        <activity
+            android:name=".Account"
+            android:exported="false" />
+        <activity
+            android:name=".ViewComplaint"
+            android:exported="false" />
+        <activity
+            android:name=".HandleTrainSchedule"
+            android:exported="false" />
+        <activity
+            android:name=".adminhome"
+            android:exported="false" />
+        <activity
+            android:name=".createAlert"
+            android:exported="false" />
+        <activity
+            android:name=".TrainSeatsBooking"
+            android:exported="false" />
+        <activity
+            android:name=".Booking"
+            android:exported="false" />
+        <activity
+            android:name=".newBooking"
+            android:exported="false" />
+        <activity
+            android:name=".Adminlogin"
+            android:exported="false" />
+        <activity
+            android:name=".logintypes"
+            android:exported="false" />
+        <activity
+            android:name=".sample"
+            android:exported="false" />
+        <activity
+            android:name=".mainmenu"
+            android:exported="false" />
+        <activity
+            android:name=".search"
+            android:exported="false" />
+        <activity
+            android:name=".passengerdashbord"
+            android:exported="false" />
+        <activity
+            android:name=".home"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPassword"
+            android:exported="false" />
+        <activity
+            android:name=".style"
+            android:exported="false" />
+        <activity
+            android:name=".viewtrainschedule"
+            android:exported="false" />
+        <activity
+            android:name=".addtrainschedule"
+            android:exported="false" />
+        <activity
+            android:name=".booking"
+            android:exported="false" />
+        <activity
+            android:name=".viewalert"
+            android:exported="false" />
+        <activity
+            android:name=".handleticket"
+            android:exported="false" />
+        <activity
+            android:name=".downloadpdf"
+            android:exported="false" />
+        <activity
+            android:name=".buy"
+            android:exported="false" />
+        <activity
+            android:name=".register"
+            android:exported="false" />
+        <activity
+            android:name=".contactus"
+            android:exported="false" />
+        <activity
+            android:name=".Passengerhomepage"
+            android:exported="false" />
+        <activity
+            android:name=".login"
+            android:exported="false" />
+        <activity
+            android:name=".welcomepage"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity" />
+    </application>
+
+</manifest>
