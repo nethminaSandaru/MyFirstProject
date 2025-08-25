@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/editTextId"
+            android:hint="ID"
+            style="@style/editBox" />
+
+        <Spinner
+            android:id="@+id/spinnerTrainType"
+            style="@style/spinnerBox" />
+
+        <Spinner
+            android:id="@+id/spinnerTrainName"
+            style="@style/spinnerBox" />
+
+        <EditText
+            android:id="@+id/editTextStartStation"
+            android:hint="Start Station"
+            style="@style/editBox" />
+
+        <EditText
+            android:id="@+id/editTextDestination"
+            android:hint="Destination"
+            style="@style/editBox" />
+
+        <EditText
+            android:id="@+id/editTextDistance"
+            android:hint="Distance"
+            style="@style/editBox" />
+
+        <EditText
+            android:id="@+id/editTextDuration"
+            android:hint="Duration"
+            style="@style/editBox" />
+
+        <EditText
+            android:id="@+id/editTextAvailableClasses"
+            android:hint="Available Classes"
+            style="@style/editBox" />
+
+        <EditText
+            android:id="@+id/editTextTrainId"
+            android:hint="Train ID"
+            style="@style/editBox" />
+
+        <Switch
+            android:id="@+id/switchActive"
+            android:text="Train Active"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnSaveTrain"
+            android:text="Save Schedule"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

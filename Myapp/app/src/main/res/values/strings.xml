@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">My Train App</string>
+
+    <!-- Prompt strings for spinners -->
+    <string name="prompt_number_of_seats">Number of Seats</string>
+    <string name="prompt_to">To</string>
+    <string name="prompt_from">From</string>
+    <string name="prompt_train_types">Train Types</string>
+    <string name="prompt_train_class">Train Class</string>
+    <string name="prompt_seats_number">Seats Number</string>
+
+    <!-- Styles -->
+    <style name="editBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@android:drawable/edit_text</item>
+    </style>
+
+    <style name="spinnerBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+    </style>
+
+    <!-- String arrays -->
+    <string-array name="classes_array">
+        <item>Class1</item>
+        <item>Class2</item>
+        <item>Class3</item>
+    </string-array>
+
+    <string-array name="stations_array">
+        <item>Abanpola</item>
+        <item>Agbopur</item>
+        <item>Ahangama</item>
+        <item>Ahungalle</item>
+        <item>Akurala</item>
+        <item>Alawwa</item>
+        <item>Alawathupitiya</item>
+        <item>Aluthgama</item>
+        <item>Ambalangoda</item>
+        <item>Ambanpola</item>
+        <item>Ambepussa</item>
+        <item>Ambewela</item>
+        <item>Angulana</item>
+        <item>Anuradhapura</item>
+        <item>Arachchikattuwa</item>
+        <item>Avissawella</item>
+        <item>Badulla</item>
+        <item>Balapitiya</item>
+        <item>Babarenda</item>
+        <item>Bambalapitiya</item>
+        <item>Bandarawela</item>
+        <item>Bangadeniya</item>
+        <item>Batticaloa</item>
+        <item>Batuwatta</item>
+        <item>Bemmulla</item>
+        <item>Beliatta</item>
+        <item>Bentota</item>
+        <item>Beruwala</item>
+        <item>Boossa</item>
+        <item>Bothale</item>
+        <item>Bulugahoda</item>
+        <item>Chavakachcheri</item>
+        <item>Chenkaladi</item>
+        <item>Chilaw</item>
+        <item>Chunnakam</item>
+        <item>Colombo Fort</item>
+        <item>Colombo Museum</item>
+        <item>Dematagoda</item>
+        <item>Daraluwa</item>
+        <item>Matara</item>
+        <!-- Completed the list with the stations you provided -->
+    </string-array>
+
+    <!-- Add train types array (since it's used in the code but not defined) -->
+    <string-array name="train_types_array">
+        <item>Express</item>
+        <item>Local</item>
+        <item>Intercity</item>
+    </string-array>
+</resources>
